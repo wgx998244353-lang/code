@@ -1,0 +1,1 @@
+{"name":"Local: main","url":"d:\\Code\\Luogu\\未分类\\P4168 [Violet] 蒲公英\\main.cpp","tests":[{"id":1796824316917,"input":"6 3 \n1 2 3 2 1 2 \n1 5 \n3 6 \n1 5\n","output":"1 \n2 \n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code\\Luogu\\未分类\\P4168 [Violet] 蒲公英\\main.cpp","group":"local","local":true}
